@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>JavaScript API Dashboard</h1>
+      <p>A collection of mini apps powered by public APIs.</p>
+    </header>
+
+    <main class="dashboard">
+      <section class="card" id="dog-card">
+        <h2>🐶 Dog Image</h2>
+        <button id="dog-btn">Get Dog</button>
+        <div id="dog-output"></div>
+      </section>
+
+      <section class="card" id="cat-card">
+        <h2>🐱 Cat Image</h2>
+        <button id="cat-btn">Get Cat</button>
+        <div id="cat-output"></div>
+      </section>
+
+      <section class="card" id="joke-card">
+        <h2>😂 Random Joke</h2>
+        <button id="joke-btn">Get Joke</button>
+        <div id="joke-output"></div>
+      </section>
+
+      <section class="card" id="github-card">
+        <h2>🧑‍💻 GitHub User</h2>
+
+        <input
+          type="text"
+          id="github-input"
+          placeholder="Enter GitHub username"
+        />
+
+        <button id="github-btn">Search</button>
+
+        <div id="github-output"></div>
+      </section>
+
+      <section class="card" id="weather-card">
+        <h2>🌤️ Chicago Weather</h2>
+
+        <button id="weather-btn">Get Weather</button>
+
+        <div id="weather-output"></div>
+      </section>
+
+      <section class="card" id="currency-card">
+        <h2>💱 USD to Mexican Peso</h2>
+
+        <button id="currency-btn">Get USD → MXN Rate</button>
+
+        <div id="currency-output"></div>
+      </section>
+
+      <section class="card" id="country-card">
+        <h2>⚽ World Cup 2026 Team Explorer</h2>
+
+        <button id="country-btn">Show Team</button>
+
+        <div id="country-output"></div>
+      </section>
+
+      <section class="card" id="movie-card">
+        <h2>🎬 Movie Search</h2>
+
+        <input
+          type="text"
+          id="movie-input"
+          placeholder="Search a movie or show"
+        />
+
+        <button id="movie-btn">Search</button>
+
+        <div id="movie-output"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Created by David Gonzalez | JavaScript API Dashboard</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
